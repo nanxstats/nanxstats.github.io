@@ -6,8 +6,15 @@
     <description>Recent content in Home on Nan Xiao | 肖楠</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Sep 2026 11:39:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:07:00 +0000</lastBuildDate>
     <atom:link href="https://nanx.me/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Automata Mono</title>
+      <link>https://nanx.me/blog/post/automata-mono/</link>
+      <pubDate>Sun, 29 Nov 2026 21:07:00 +0000</pubDate>
+      <guid>https://nanx.me/blog/post/automata-mono/</guid>
+      <description>My Thanksgiving side project this year is Automata Mono, a fork of Roboto Mono with redrawn glyphs and Fira Code programming ligatures.&#xA;Automata Mono character set and ligatures On macOS, install it with Homebrew:&#xA;brew install --cask nanxstats/tap/font-automata-mono Or download fonts/AutomataMono-*.ttf manually from github.com/nanxstats/automata-mono.&#xA;Why Roboto Mono? Roboto Mono is the most popular monospaced font on Google Fonts, so it is worth making it feel right to me. I tried it many times in my editor and terminal before, and it never worked out: I’m too picky about small glyph shapes.</description>
+    </item>
     <item>
       <title>shinygenui: Generative UI for Shiny</title>
       <link>https://nanx.me/blog/post/shinygenui/</link>

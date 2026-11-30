@@ -2,22 +2,43 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://nanx.me/blog/post/automata-mono/</loc>
+    <lastmod>2026-11-29T21:07:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nanx.me/blog/</loc>
+    <lastmod>2026-11-29T21:07:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nanx.me/tags/coding-fonts/</loc>
+    <lastmod>2026-11-29T21:07:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nanx.me/tags/fontforge/</loc>
+    <lastmod>2026-11-29T21:07:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nanx.me/</loc>
+    <lastmod>2026-11-29T21:07:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nanx.me/tags/monospaced-font/</loc>
+    <lastmod>2026-11-29T21:07:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nanx.me/tags/programming-ligatures/</loc>
+    <lastmod>2026-11-29T21:07:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nanx.me/tags/roboto-mono/</loc>
+    <lastmod>2026-11-29T21:07:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nanx.me/tags/</loc>
+    <lastmod>2026-11-29T21:07:00+00:00</lastmod>
+  </url><url>
     <loc>https://nanx.me/tags/a2ui/</loc>
     <lastmod>2026-09-09T11:39:00+00:00</lastmod>
   </url><url>
     <loc>https://nanx.me/tags/agentic-ai/</loc>
     <lastmod>2026-09-09T11:39:00+00:00</lastmod>
   </url><url>
-    <loc>https://nanx.me/blog/</loc>
-    <lastmod>2026-09-09T11:39:00+00:00</lastmod>
-  </url><url>
     <loc>https://nanx.me/tags/ellmer/</loc>
     <lastmod>2026-09-09T11:39:00+00:00</lastmod>
   </url><url>
     <loc>https://nanx.me/tags/generative-ui/</loc>
-    <lastmod>2026-09-09T11:39:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nanx.me/</loc>
     <lastmod>2026-09-09T11:39:00+00:00</lastmod>
   </url><url>
     <loc>https://nanx.me/tags/json-render/</loc>
@@ -39,9 +60,6 @@
     <lastmod>2026-09-09T11:39:00+00:00</lastmod>
   </url><url>
     <loc>https://nanx.me/blog/post/shinygenui/</loc>
-    <lastmod>2026-09-09T11:39:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nanx.me/tags/</loc>
     <lastmod>2026-09-09T11:39:00+00:00</lastmod>
   </url><url>
     <loc>https://nanx.me/tags/tool-calling/</loc>
@@ -158,19 +176,10 @@
     <loc>https://nanx.me/blog/post/anthrosevka-mono/</loc>
     <lastmod>2026-06-03T21:03:00+00:00</lastmod>
   </url><url>
-    <loc>https://nanx.me/tags/coding-fonts/</loc>
-    <lastmod>2026-06-03T21:03:00+00:00</lastmod>
-  </url><url>
     <loc>https://nanx.me/tags/iosevka/</loc>
     <lastmod>2026-06-03T21:03:00+00:00</lastmod>
   </url><url>
     <loc>https://nanx.me/tags/iosevka-customizer/</loc>
-    <lastmod>2026-06-03T21:03:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nanx.me/tags/monospaced-font/</loc>
-    <lastmod>2026-06-03T21:03:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nanx.me/tags/programming-ligatures/</loc>
     <lastmod>2026-06-03T21:03:00+00:00</lastmod>
   </url><url>
     <loc>https://nanx.me/tags/ggplot2/</loc>
