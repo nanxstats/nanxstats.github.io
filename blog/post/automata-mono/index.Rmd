@@ -12,7 +12,7 @@ tags:
   - FontForge
 meta_img: "image/automata-mono-specimen-1.png"
 description: >
-  Automata Mono is a fork of Roboto Mono with redrawn glyphs and Fira Code
+  Automata Mono is a fork of Roboto Mono with redrawn glyphs and JetBrains Mono
   programming ligatures, patched programmatically with FontForge, fontTools,
   and AI coding agents.
 ---
@@ -20,7 +20,7 @@ description: >
 My Thanksgiving side project this year is
 [Automata Mono](https://github.com/nanxstats/automata-mono), a fork of
 [Roboto Mono](https://github.com/googlefonts/RobotoMono) with redrawn glyphs
-and Fira Code programming ligatures.
+and JetBrains Mono programming ligatures.
 
 ![Automata Mono character set and ligatures](/image/automata-mono-specimen-1.png)
 
